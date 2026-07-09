@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpsAgent | Agentic Facility Ops AI Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= ONBOARDING VIEW ================= -->
+  <div id="onboarding-view" class="view active">
+    <!-- Top Nav -->
+    <header class="navbar">
+      <div class="navbar-brand">
+        <svg class="brand-logo-svg" viewBox="0 0 40 40" width="32" height="32">
+          <path d="M20 5 L35 30 L5 30 Z" fill="none" stroke="var(--primary)" stroke-width="4" stroke-linejoin="round" />
+          <path d="M20 12 L30 28 L10 28 Z" fill="none" stroke="var(--primary-light)" stroke-width="3" stroke-linejoin="round" opacity="0.7"/>
+          <circle cx="20" cy="5" r="3" fill="var(--primary-glow)"/>
+          <circle cx="35" cy="30" r="3" fill="var(--primary-glow)"/>
+          <circle cx="5" cy="30" r="3" fill="var(--primary-glow)"/>
+        </svg>
+        <span class="brand-text">OpsAgent</span>
+        <span class="brand-divider">|</span>
+        <span class="brand-subtitle">Agentic Facility Ops AI Platform</span>
+      </div>
+      <a href="#" class="help-link" id="help-btn">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        Need help?
+      </a>
+    </header>
+
+    <main class="onboarding-container">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <h1 class="hero-title">Get started with <span class="gradient-text">OpsAgent</span></h1>
+          <p class="hero-subtitle">Set up your workspace in a few simple steps and let AI agents handle your facility operations.</p>
+        </div>
+
+        <div class="hero-graphic">
+          <div class="svg-container">
+            <!-- Animated Isometric Facility & Agent Network Graph -->
+            <svg viewBox="0 0 400 350" width="100%" height="100%" class="isometric-svg">
+              <!-- Grid Floor -->
+              <path d="M 200 40 L 360 130 L 200 220 L 40 130 Z" fill="none" stroke="rgba(79, 70, 229, 0.08)" stroke-width="2" />
+              <path d="M 200 55 L 340 135 L 200 215 L 60 135 Z" fill="none" stroke="rgba(79, 70, 229, 0.05)" stroke-width="1.5" />
+              
+              <!-- Data Links -->
+              <path class="flow-path" id="p1" d="M 110 160 L 200 130" fill="none" stroke="rgba(79, 70, 229, 0.3)" stroke-width="2" stroke-dasharray="6,6" />
+              <path class="flow-path" id="p2" d="M 290 160 L 200 130" fill="none" stroke="rgba(79, 70, 229, 0.3)" stroke-width="2" stroke-dasharray="6,6" />
+              <path class="flow-path" id="p3" d="M 200 240 L 200 130" fill="none" stroke="rgba(79, 70, 229, 0.3)" stroke-width="2" stroke-dasharray="6,6" />
+              
+              <!-- Left Isometric Building (Card 1 Indicator) -->
+              <g class="iso-building" transform="translate(70, 150)">
+                <!-- Left Face -->
+                <path d="M 0 0 L 25 15 L 25 55 L 0 40 Z" fill="#c7d2fe" opacity="0.85"/>
+                <!-- Right Face -->
+                <path d="M 25 15 L 50 0 L 50 40 L 25 55 Z" fill="#818cf8" opacity="0.9"/>
+                <!-- Top Face -->
+                <path d="M 0 0 L 25 -15 L 50 0 L 25 15 Z" fill="#e0e7ff" />
+                <!-- Windows/Details -->
+                <path d="M 8 10 L 18 16 L 18 26 L 8 20 Z" fill="rgba(255, 255, 255, 0.6)"/>
+                <path d="M 32 10 L 42 4 L 42 14 L 32 20 Z" fill="rgba(255, 255, 255, 0.6)"/>
+                <!-- Ring Glow -->
+                <ellipse cx="25" cy="55" rx="30" ry="12" fill="none" stroke="rgba(79, 70, 229, 0.2)" stroke-width="2" stroke-dasharray="4,4"/>
+              </g>
+
+              <!-- Right Isometric Building/Server (Card 2 Indicator) -->
+              <g class="iso-server" transform="translate(270, 150)">
+                <path d="M 0 0 L 25 15 L 25 55 L 0 40 Z" fill="#a7f3d0" opacity="0.85"/>
+                <path d="M 25 15 L 50 0 L 50 40 L 25 55 Z" fill="#34d399" opacity="0.9"/>
+                <path d="M 0 0 L 25 -15 L 50 0 L 25 15 Z" fill="#ecfdf5" />
+                <!-- Server Slots -->
+                <line x1="5" y1="12" x2="20" y2="21" stroke="#047857" stroke-width="2" />
+                <line x1="5" y1="22" x2="20" y2="31" stroke="#047857" stroke-width="2" />
+                <line x1="30" y1="15" x2="45" y2="6" stroke="#047857" stroke-width="2" />
+                <line x1="30" y1="25" x2="45" y2="16" stroke="#047857" stroke-width="2" />
+                <circle cx="25" cy="45" r="4" fill="#059669" />
+              </g>
+
+              <!-- Central Float Platform (OpsAgent Core Loop) -->
+              <g class="central-ops-core" transform="translate(170, 95)">
+                <!-- Animated floating Platform base -->
+                <ellipse cx="30" cy="50" rx="45" ry="20" fill="rgba(79, 70, 229, 0.08)"/>
+                <ellipse cx="30" cy="45" rx="38" ry="16" fill="rgba(79, 70, 229, 0.12)" stroke="rgba(79, 70, 229, 0.4)" stroke-width="2"/>
+                <ellipse cx="30" cy="45" rx="20" ry="8" fill="rgba(79, 70, 229, 0.2)"/>
+                
+                <!-- Hanging 3D Loop Logo that floats & spins -->
+                <g class="floating-logo-group">
+                  <path d="M 30 5 L 55 40 L 5 40 Z" fill="none" stroke="var(--primary)" stroke-width="6" stroke-linejoin="round" class="glow-effect" />
+                  <path d="M 30 13 L 47 38 L 13 38 Z" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round" opacity="0.8"/>
+                  <circle cx="30" cy="5" r="4" fill="var(--primary-glow)"/>
+                  <circle cx="55" cy="40" r="4" fill="var(--primary-glow)"/>
+                  <circle cx="5" cy="40" r="4" fill="var(--primary-glow)"/>
+                </g>
+              </g>
+              
+              <!-- Connected Sensor nodes with pulses -->
+              <circle cx="100" cy="220" r="4" fill="#6366f1" class="pulse-node-indigo"/>
+              <line x1="100" y1="220" x2="95" y2="190" stroke="rgba(79,70,229,0.3)" stroke-width="1.5"/>
+              
+              <circle cx="280" cy="235" r="4" fill="#f59e0b" class="pulse-node-amber"/>
+              <line x1="280" y1="235" x2="295" y2="195" stroke="rgba(245,158,11,0.3)" stroke-width="1.5"/>
+
+              <!-- Flowing Particles -->
+              <circle r="4" fill="var(--primary)">
+                <animateMotion dur="4s" repeatCount="indefinite" path="M 110 160 L 200 130" />
+              </circle>
+              <circle r="4" fill="#34d399">
+                <animateMotion dur="3.5s" repeatCount="indefinite" path="M 290 160 L 200 130" />
+              </circle>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Steps & Setup Checklist Section -->
+      <section class="setup-section">
+        <h2 class="section-title">Start in 3 simple steps</h2>
+        <div class="steps-progress-line">
+          <div class="steps-progress-dot"></div>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1: Add Organization -->
+          <div class="step-card" id="step-card-1" data-step="1">
+            <div class="step-badge">1</div>
+            <div class="step-icon-wrapper org-theme">
+              <!-- Building Icon -->
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                <line x1="9" y1="22" x2="9" y2="16"></line>
+                <line x1="15" y1="22" x2="15" y2="16"></line>
+                <line x1="9" y1="16" x2="15" y2="16"></line>
+                <path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01"></path>
+              </svg>
+              <div class="completed-checkmark">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+            </div>
+            <h3 class="step-headline">Add your organization</h3>
+            <p class="step-description">Tell us about your organization and facilities.</p>
+            
+            <!-- Interactive Form (Collapsible) -->
+            <div class="step-interactive-panel" id="panel-step-1">
+              <div class="form-group">
+                <label for="input-org-name">Organization Name</label>
+                <input type="text" id="input-org-name" placeholder="e.g. Acme HQ Facility" class="custom-input">
+              </div>
+              <div class="form-group">
+                <label for="select-buildings">Total Buildings</label>
+                <select id="select-buildings" class="custom-select">
+                  <option value="">Select counts...</option>
+                  <option value="1">1 Building</option>
+                  <option value="2-5">2-5 Buildings</option>
+                  <option value="5-10">5-10 Buildings</option>
+                  <option value="10+">10+ Campus Facilities</option>
+                </select>
+              </div>
+              <button class="btn btn-secondary btn-save-step" data-step="1">Save Details</button>
+            </div>
+            <div class="step-summary-info" id="summary-step-1">Not configured</div>
+          </div>
+
+          <!-- Step 2: Connect Data -->
+          <div class="step-card" id="step-card-2" data-step="2">
+            <div class="step-badge">2</div>
+            <div class="step-icon-wrapper data-theme">
+              <!-- Database Icon -->
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+              <div class="completed-checkmark">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+            </div>
+            <h3 class="step-headline">Connect your data</h3>
+            <p class="step-description">Integrate your systems to bring in assets, work orders, and more.</p>
+
+            <!-- Interactive Choices (Collapsible) -->
+            <div class="step-interactive-panel" id="panel-step-2">
+              <label class="checkbox-label">
+                <input type="checkbox" name="data-source" value="BACnet">
+                <span>BACnet / IP Systems</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="data-source" value="Modbus">
+                <span>Modbus TCP Meters</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="data-source" value="MQTT">
+                <span>MQTT Broker IoT Sensors</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="data-source" value="API">
+                <span>Enterprise CMMS API</span>
+              </label>
+              <button class="btn btn-secondary btn-save-step" data-step="2">Save Integrations</button>
+            </div>
+            <div class="step-summary-info" id="summary-step-2">Not connected</div>
+          </div>
+
+          <!-- Step 3: Activate AI Agents -->
+          <div class="step-card" id="step-card-3" data-step="3">
+            <div class="step-badge">3</div>
+            <div class="step-icon-wrapper agent-theme">
+              <!-- Robot Icon -->
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M12 7v4M8 15h.01M16 15h.01"></path>
+              </svg>
+              <div class="completed-checkmark">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+            </div>
+            <h3 class="step-headline">Activate AI agents</h3>
+            <p class="step-description">Choose agents, set goals, and let OpsAgent get to work.</p>
+
+            <!-- Interactive Toggle List (Collapsible) -->
+            <div class="step-interactive-panel" id="panel-step-3">
+              <label class="checkbox-label">
+                <input type="checkbox" class="agent-setup-toggle" value="Energy" checked>
+                <span>Energy Agent (Optimizes utilities)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" class="agent-setup-toggle" value="Maintenance" checked>
+                <span>Maintenance Agent (Predicts leaks/spikes)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" class="agent-setup-toggle" value="Occupancy" checked>
+                <span>Occupancy Agent (Space analytics)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" class="agent-setup-toggle" value="Security" checked>
+                <span>Security Agent (Anomaly alerts)</span>
+              </label>
+              <button class="btn btn-secondary btn-save-step" data-step="3">Save Toggles</button>
+            </div>
+            <div class="step-summary-info" id="summary-step-3">4 Agents active</div>
+          </div>
+        </div>
+
+        <!-- Action Button -->
+        <div class="onboarding-action-area">
+          <button id="get-started-btn" class="btn btn-primary pulse-btn">
+            Let's get started
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <span class="action-subtext">Takes ~5 minutes</span>
+        </div>
+      </section>
+
+      <!-- Footer secure message -->
+      <footer class="onboarding-footer">
+        <div class="security-banner">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--primary)" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polyline points="9 11 11 13 15 9" stroke="var(--primary)" stroke-width="2.5"/>
+          </svg>
+          <span class="security-text">Your data is secure and never shared. You're in control at every step.</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+
+  <!-- ================= DASHBOARD VIEW ================= -->
+  <div id="dashboard-view" class="view">
+    <div class="dashboard-layout">
+      
+      <!-- Side Nav Pane -->
+      <aside class="sidebar" id="sidebar">
+        <!-- Logo Header -->
+        <div class="sidebar-header">
+          <svg class="sidebar-logo-svg" viewBox="0 0 40 40" width="34" height="34">
+            <path d="M20 5 L35 30 L5 30 Z" fill="none" stroke="white" stroke-width="4.5" stroke-linejoin="round" />
+            <path d="M20 12 L30 28 L10 28 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linejoin="round" />
+            <circle cx="20" cy="5" r="2.5" fill="#6366f1"/>
+            <circle cx="35" cy="30" r="2.5" fill="#6366f1"/>
+            <circle cx="5" cy="30" r="2.5" fill="#6366f1"/>
+          </svg>
+          <div class="logo-titles">
+            <span class="logo-main">Agentic</span>
+            <span class="logo-sub">Facility Ops AI</span>
+            <span class="logo-badge">PLATFORM</span>
+          </div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="sidebar-menu">
+          <ul>
+            <li>
+              <a href="#" class="menu-item" data-tab="overview">
+                <!-- Overview Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                Overview
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="dashboard">
+                <!-- Dashboard Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                Dashboard
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="agents">
+                <!-- AI Agents Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4M8 15h.01M16 15h.01"></path></svg>
+                AI Agents
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item active" data-tab="modules">
+                <!-- Modules Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                Modules
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="orders">
+                <!-- Work Orders Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Work Orders
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="assets">
+                <!-- Assets Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                Assets
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="monitoring">
+                <!-- Monitoring Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                Monitoring
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="analytics">
+                <!-- Analytics Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                Analytics
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="reports">
+                <!-- Reports Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Reports
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="alerts">
+                <!-- Alerts Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                Alerts
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="schedules">
+                <!-- Schedules Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                Schedules
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="integrations">
+                <!-- Integrations Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                Integrations
+              </a>
+            </li>
+            <li>
+              <a href="#" class="menu-item" data-tab="settings">
+                <!-- Settings Icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                Settings
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- AI Assistant Card -->
+        <div class="sidebar-assistant-card">
+          <div class="assistant-avatar-row">
+            <div class="assistant-avatar">
+              <span class="pulse-indicator online"></span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M12 7v4M8 15h.01M16 15h.01"></path>
+              </svg>
+            </div>
+            <div class="assistant-details">
+              <span class="assistant-name">AI Assistant</span>
+              <span class="assistant-status">Online</span>
+            </div>
+          </div>
+          <p class="assistant-teaser">Ask anything about your facility operations...</p>
+          <button class="btn btn-secondary btn-ask-ai" id="sidebar-ask-ai-btn">
+            Ask AI
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- User Info / Profile -->
+        <div class="sidebar-profile">
+          <div class="profile-avatar">
+            AM
+          </div>
+          <div class="profile-details">
+            <span class="profile-name">Arjun Mehta</span>
+            <span class="profile-role">Facility Manager</span>
+          </div>
+          <button class="logout-btn" id="logout-btn" title="Logout">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <div class="main-content" id="main-content-scroll">
+        <!-- Top Toolbar -->
+        <header class="dashboard-header">
+          <div class="header-left">
+            <button class="hamburger-menu" id="toggle-sidebar-btn">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+            <div class="search-bar">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" placeholder="Search for assets, work orders, meters..." id="global-search-input">
+            </div>
+          </div>
+          <div class="header-right">
+            <div class="clock-display" id="dashboard-clock">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 6px;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span id="live-time">00:00:00 AM</span>
+            </div>
+            <button class="header-action-btn notifications-badge" title="Notifications">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+              <span class="badge-count">3</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Inner Content (Modules Tab Focus) -->
+        <main class="content-body" id="tab-content-container">
+          
+          <!-- Modules Page Template -->
+          <div id="page-modules" class="tab-page active">
+            <div class="page-header">
+              <h1 class="page-title">AI Agent Modules</h1>
+              <p class="page-subtitle">Autonomous AI agents working together to optimize your facility operations.</p>
+            </div>
+
+            <!-- Overview Stats Grid -->
+            <div class="stats-grid">
+              
+              <!-- Card 1: Active Count -->
+              <div class="stat-card">
+                <div class="stat-icon-wrapper active-theme">
+                  <!-- Modules Icon Grid -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg>
+                </div>
+                <div class="stat-data">
+                  <div class="stat-headline">
+                    <span id="active-modules-count" class="counter-number">4</span>
+                    <span class="active-badge-status-dot">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--success)" stroke-width="3">
+                        <polyline points="20 6 9 17 4 12"/>
+                      </svg>
+                    </span>
+                  </div>
+                  <p class="stat-label">Active Modules running smoothly</p>
+                </div>
+              </div>
+
+              <!-- Card 2: Efficiency Gain -->
+              <div class="stat-card">
+                <div class="stat-icon-wrapper gain-theme">
+                  <!-- Trend Icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                    <polyline points="17 6 23 6 23 12"></polyline>
+                  </svg>
+                </div>
+                <div class="stat-data">
+                  <div class="stat-headline">
+                    <span class="counter-number">12.4%</span>
+                  </div>
+                  <p class="stat-label">Avg. Efficiency Gain this month</p>
+                </div>
+                <!-- Sparkline SVG -->
+                <div class="mini-sparkline green-sparkline">
+                  <svg viewBox="0 0 100 30" width="80" height="24">
+                    <path d="M0,25 Q15,22 30,12 T60,18 T90,5 L100,2" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Card 3: Energy Savings -->
+              <div class="stat-card">
+                <div class="stat-icon-wrapper energy-theme">
+                  <!-- Lightning Icon -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+                <div class="stat-data">
+                  <div class="stat-headline">
+                    <span class="counter-number">18.7%</span>
+                  </div>
+                  <p class="stat-label">Energy Savings this month</p>
+                </div>
+                <!-- Sparkline SVG -->
+                <div class="mini-sparkline orange-sparkline">
+                  <svg viewBox="0 0 100 30" width="80" height="24">
+                    <path d="M0,28 Q15,15 30,22 T60,8 T90,14 L100,5" fill="none" stroke="var(--warning)" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-bar">
+              <button class="filter-btn active" data-filter="all">All Modules</button>
+              <button class="filter-btn" data-filter="operations">Operations</button>
+              <button class="filter-btn" data-filter="maintenance">Maintenance</button>
+              <button class="filter-btn" data-filter="sustainability">Sustainability</button>
+              <button class="filter-btn" data-filter="security">Security</button>
+            </div>
+
+            <!-- Agent Cards Modules Container -->
+            <div class="modules-list" id="modules-list-container">
+              
+              <!-- Module 1: Energy Agent -->
+              <article class="agent-card sustainability" id="agent-energy" data-agent="energy">
+                <div class="agent-avatar-col font-success">
+                  <div class="agent-icon-outer energy-glow">
+                    <!-- Lightning Bolt -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                  </div>
+                  <span class="agent-status-label active">Active</span>
+                </div>
+                
+                <div class="agent-description-col">
+                  <div class="agent-header-row">
+                    <h3 class="agent-title">1. Energy Agent</h3>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked class="agent-status-toggle" data-target="energy">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                  <p class="agent-bio">Monitors and optimizes energy and utility consumption across facilities using AI insights.</p>
+                  
+                  <ul class="agent-checklist">
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Energy Monitoring
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      HVAC Optimization
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Lighting Optimization
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Demand Forecasting
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="agent-stats-col">
+                  <span class="stats-duration">This Month</span>
+                  <div class="stats-metric-item">
+                    <span class="metric-value font-success">12.4%</span>
+                    <span class="metric-desc">Energy Savings</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">₹1.25L</span>
+                    <span class="metric-desc">Cost Savings</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">98%</span>
+                    <span class="metric-desc">Forecast Accuracy</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Module 2: Maintenance Agent -->
+              <article class="agent-card maintenance" id="agent-maintenance" data-agent="maintenance">
+                <div class="agent-avatar-col font-info">
+                  <div class="agent-icon-outer maintenance-glow">
+                    <!-- Wrench -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                    </svg>
+                  </div>
+                  <span class="agent-status-label active">Active</span>
+                </div>
+                
+                <div class="agent-description-col">
+                  <div class="agent-header-row">
+                    <h3 class="agent-title">2. Maintenance Agent</h3>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked class="agent-status-toggle" data-target="maintenance">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                  <p class="agent-bio">Predicts equipment failures and automates maintenance workflows.</p>
+                  
+                  <ul class="agent-checklist">
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Equipment Health Monitoring
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Predictive Maintenance
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Work Order Generation
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Downtime Reduction
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="agent-stats-col">
+                  <span class="stats-duration">This Month</span>
+                  <div class="stats-metric-item">
+                    <span class="metric-value font-info">92%</span>
+                    <span class="metric-desc">MTTR Improvement</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">156</span>
+                    <span class="metric-desc">Work Orders Closed</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">23%</span>
+                    <span class="metric-desc">Downtime Reduced</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Module 3: Occupancy Agent -->
+              <article class="agent-card operations" id="agent-occupancy" data-agent="occupancy">
+                <div class="agent-avatar-col font-warning">
+                  <div class="agent-icon-outer occupancy-glow">
+                    <!-- Users -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </div>
+                  <span class="agent-status-label active">Active</span>
+                </div>
+                
+                <div class="agent-description-col">
+                  <div class="agent-header-row">
+                    <h3 class="agent-title">3. Occupancy Agent</h3>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked class="agent-status-toggle" data-target="occupancy">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                  <p class="agent-bio">Analyzes space utilization and optimizes occupancy and workspace allocation.</p>
+                  
+                  <ul class="agent-checklist">
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Space Utilization
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Occupancy Heatmaps
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Workspace Optimization
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Usage Forecasting
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="agent-stats-col">
+                  <span class="stats-duration">This Month</span>
+                  <div class="stats-metric-item">
+                    <span class="metric-value font-warning">65%</span>
+                    <span class="metric-desc">Avg. Space Utilization</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">18%</span>
+                    <span class="metric-desc">Space Optimized</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">85%</span>
+                    <span class="metric-desc">Forecast Accuracy</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Module 4: Security Agent -->
+              <article class="agent-card security" id="agent-security" data-agent="security">
+                <div class="agent-avatar-col font-security">
+                  <div class="agent-icon-outer security-glow">
+                    <!-- Shield -->
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </div>
+                  <span class="agent-status-label active">Active</span>
+                </div>
+                
+                <div class="agent-description-col">
+                  <div class="agent-header-row">
+                    <h3 class="agent-title">4. Security Agent</h3>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked class="agent-status-toggle" data-target="security">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                  <p class="agent-bio">Monitors security systems and detects anomalies to ensure a safe environment.</p>
+                  
+                  <ul class="agent-checklist">
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Access Control Monitoring
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Anomaly Detection
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Incident Alerts
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      Video Analytics
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="agent-stats-col">
+                  <span class="stats-duration">This Month</span>
+                  <div class="stats-metric-item">
+                    <span class="metric-value font-security">120</span>
+                    <span class="metric-desc">Security Events</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">99.6%</span>
+                    <span class="metric-desc">Threat Detection</span>
+                  </div>
+                  <div class="stats-metric-item">
+                    <span class="metric-value">15</span>
+                    <span class="metric-desc">Anomalies Resolved</span>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+
+            <!-- Collaboration Flow Section -->
+            <section class="collaboration-section">
+              <div class="collab-header-row">
+                <div class="collab-titles">
+                  <h3 class="collab-title">AI Agents Working Together</h3>
+                  <p class="collab-subtitle">Our agents collaborate autonomously to deliver smarter, safer, and more efficient facilities.</p>
+                </div>
+                <button class="btn btn-secondary" id="view-orchestration-btn">
+                  View Orchestration Flow
+                  <span class="pulse-ring-slow"></span>
+                </button>
+              </div>
+
+              <!-- Interactive Node Graph -->
+              <div class="orchestration-map-container">
+                <svg viewBox="0 0 800 220" width="100%" height="100%" class="orchestration-graph">
+                  <!-- Connections Network Lines -->
+                  <path id="line-energy-maintenance" d="M 220 110 L 380 110" stroke="rgba(16, 185, 129, 0.4)" stroke-width="3" fill="none" class="active-connection"/>
+                  <path id="line-maintenance-occupancy" d="M 420 110 L 580 110" stroke="rgba(14, 165, 233, 0.4)" stroke-width="3" fill="none" class="active-connection"/>
+                  <path id="line-occupancy-security" d="M 620 110 L 710 110" stroke="rgba(245, 158, 11, 0.4)" stroke-width="3" fill="none" class="active-connection"/>
+                  
+                  <path id="line-energy-occupancy" d="M 200 80 C 300 15, 500 15, 600 80" stroke="rgba(16, 185, 129, 0.25)" stroke-width="2" stroke-dasharray="5,5" fill="none" class="active-connection"/>
+                  <path id="line-security-maintenance" d="M 720 140 C 600 205, 500 205, 400 140" stroke="rgba(139, 92, 246, 0.25)" stroke-width="2" stroke-dasharray="5,5" fill="none" class="active-connection"/>
+
+                  <!-- Flowing Particles -->
+                  <circle r="4.5" fill="#10b981" class="flow-particle" id="p-energy-maint">
+                    <animateMotion dur="3s" repeatCount="indefinite" path="M 220 110 L 380 110"/>
+                  </circle>
+                  <circle r="4.5" fill="#0ea5e9" class="flow-particle" id="p-maint-occup">
+                    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 420 110 L 580 110"/>
+                  </circle>
+                  <circle r="4.5" fill="#f59e0b" class="flow-particle" id="p-occup-sec">
+                    <animateMotion dur="2.5s" repeatCount="indefinite" path="M 620 110 L 710 110"/>
+                  </circle>
+                  
+                  <circle r="3.5" fill="#10b981" class="flow-particle" id="p-energy-occup">
+                    <animateMotion dur="6s" repeatCount="indefinite" path="M 200 80 C 300 15, 500 15, 600 80"/>
+                  </circle>
+
+                  <!-- Node 1: Energy Agent -->
+                  <g class="map-node font-success" id="node-energy" transform="translate(160, 75)">
+                    <rect x="0" y="0" width="80" height="70" rx="12" fill="var(--card-bg)" stroke="rgba(16, 185, 129, 0.2)" stroke-width="2" class="node-box shadow-sm"/>
+                    <circle cx="40" cy="25" r="18" fill="rgba(16, 185, 129, 0.1)" class="node-circle"/>
+                    <!-- Lightning Bolt icon -->
+                    <path d="M 41.5 15 L 34.5 25 L 39.5 25 L 38.5 35 L 45.5 25 L 40.5 25 Z" fill="#10b981"/>
+                    <text x="40" y="60" text-anchor="middle" font-family="Outfit" font-size="11" font-weight="600" fill="#334155">Energy</text>
+                  </g>
+
+                  <!-- Node 2: Maintenance Agent -->
+                  <g class="map-node font-info" id="node-maintenance" transform="translate(360, 75)">
+                    <rect x="0" y="0" width="80" height="70" rx="12" fill="var(--card-bg)" stroke="rgba(14, 165, 233, 0.2)" stroke-width="2" class="node-box shadow-sm"/>
+                    <circle cx="40" cy="25" r="18" fill="rgba(14, 165, 233, 0.1)" class="node-circle"/>
+                    <!-- Wrench Icon -->
+                    <path d="M 37 17 A 4 4 0 0 1 45 22 L 40 27 L 35 22 A 4 4 0 0 1 37 17 Z" fill="#0ea5e9"/>
+                    <rect x="38.5" y="24" width="3" height="11" rx="1" fill="#0ea5e9" transform="rotate(-45 40 29.5)"/>
+                    <text x="40" y="60" text-anchor="middle" font-family="Outfit" font-size="11" font-weight="600" fill="#334155">Maintenance</text>
+                  </g>
+
+                  <!-- Node 3: Occupancy Agent -->
+                  <g class="map-node font-warning" id="node-occupancy" transform="translate(560, 75)">
+                    <rect x="0" y="0" width="80" height="70" rx="12" fill="var(--card-bg)" stroke="rgba(245, 158, 11, 0.2)" stroke-width="2" class="node-box shadow-sm"/>
+                    <circle cx="40" cy="25" r="18" fill="rgba(245, 158, 11, 0.1)" class="node-circle"/>
+                    <!-- Users Icon representation -->
+                    <circle cx="40" cy="21" r="5" fill="#f59e0b"/>
+                    <path d="M 32 31 A 8 8 0 0 1 48 31 Z" fill="#f59e0b"/>
+                    <text x="40" y="60" text-anchor="middle" font-family="Outfit" font-size="11" font-weight="600" fill="#334155">Occupancy</text>
+                  </g>
+
+                  <!-- Node 4: Security Agent -->
+                  <g class="map-node font-security" id="node-security" transform="translate(710, 75)">
+                    <rect x="0" y="0" width="80" height="70" rx="12" fill="var(--card-bg)" stroke="rgba(139, 92, 246, 0.2)" stroke-width="2" class="node-box shadow-sm"/>
+                    <circle cx="40" cy="25" r="18" fill="rgba(139, 92, 246, 0.1)" class="node-circle"/>
+                    <!-- Shield Icon -->
+                    <path d="M 40 16 L 47 19 L 47 24 C 47 29, 43 32, 40 33 C 37 32, 33 29, 33 24 L 33 19 Z" fill="#8b5cf6"/>
+                    <text x="40" y="60" text-anchor="middle" font-family="Outfit" font-size="11" font-weight="600" fill="#334155">Security</text>
+                  </g>
+                </svg>
+              </div>
+            </section>
+          </div>
+
+          <!-- Other tab page placeholders for high fidelity routing -->
+          <div id="page-placeholder" class="tab-page">
+            <div class="placeholder-card">
+              <div class="pulse-icon-placeholder">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="var(--primary)" stroke-width="1.5">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <h2 id="placeholder-title">Page Title</h2>
+              <p class="placeholder-text">This section of the <strong>OpsAgent Platform</strong> is currently operating in simulated background mode. The Facility Ops AI is running telemetry audits here.</p>
+              <button class="btn btn-primary" id="placeholder-back-btn">Return to Modules</button>
+            </div>
+          </div>
+
+        </main>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ================= FLOATING MOCK AI CHAT SIDEBAR ================= -->
+  <div class="chat-slide-panel" id="chat-panel">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <span class="chat-status-pulse"></span>
+        <h4>Facility AI Assistant</h4>
+      </div>
+      <button class="chat-close-btn" id="chat-close-btn" title="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="chat-messages-container" id="chat-messages">
+      <div class="chat-message bot-msg">
+        <div class="msg-bubble">
+          Hello! I am your <strong>OpsAgent AI Assistant</strong>. I have real-time links to the Energy, Maintenance, Occupancy, and Security agents. How can I help you manage your facility today?
+        </div>
+      </div>
+    </div>
+
+    <!-- Pre-defined quick question prompts -->
+    <div class="chat-quick-prompts">
+      <button class="quick-prompt-btn" data-question="What is the current savings count?">Check Energy metrics</button>
+      <button class="quick-prompt-btn" data-question="Are there any security alerts?">Check Security status</button>
+      <button class="quick-prompt-btn" data-question="Any pending maintenance today?">Review Maintenance items</button>
+    </div>
+
+    <div class="chat-input-area">
+      <input type="text" placeholder="Ask about utilities, schedules, alarms..." id="chat-text-input">
+      <button class="chat-send-btn" id="chat-send-btn" title="Send Message">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ================= ORCHESTRATION LOGGER MODAL ================= -->
+  <div class="modal-overlay" id="orchestration-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title-row">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--primary)" stroke-width="2" style="margin-right:8px; vertical-align:middle;">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+          Autonomous Collaboration Logs
+        </h3>
+        <button class="modal-close-btn" id="modal-close-btn" title="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-description">Observe live communication exchanges and optimization routines executed by your active facility agents.</p>
+        
+        <!-- Live Terminal Simulator -->
+        <div class="terminal-log-window">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="term-dot dot-red"></span>
+              <span class="term-dot dot-yellow"></span>
+              <span class="term-dot dot-green"></span>
+            </div>
+            <span class="terminal-title">agent-orchestration-daemon.log</span>
+            <span class="terminal-pill">LIVE FEED</span>
+          </div>
+          <div class="terminal-content" id="terminal-log-content">
+            <div class="log-line system-line">[SYSTEM] Daemon starting... Connecting agent nodes.</div>
+            <div class="log-line system-line">[SYSTEM] Connected to BACnet/IP core and weather data endpoints.</div>
+            <div class="log-line energy-line">[Energy Agent] Audited Building A solar inverter output: 45kW (Peak).</div>
+            <div class="log-line occupancy-line">[Occupancy Agent] Conference Area 2 heat count spikes. Room at 92% capacity.</div>
+            <div class="log-line energy-line">[Energy Agent] Signaling HVAC handler: Decreasing setpoint in Zone 2 to 21°C to match high occupancy.</div>
+            <div class="log-line security-line">[Security Agent] Face matching active at Gate 1. All entry records certified.</div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="clear-logs-btn">Clear Stream</button>
+        <button class="btn btn-primary" id="pause-logs-btn">Pause Stream</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
